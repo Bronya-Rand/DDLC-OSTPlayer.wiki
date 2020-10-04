@@ -25,6 +25,6 @@ Here is a brief explanation to what each section does
 
 ## Defining Automatically
 This depends whether you changed the path of where the player scans. If you did so, follow through with this guide but of course direct it to your new location.
-1. Drop the files you want to be defined to the player to a folder called track in the `game` folder.
+1. Drop the files you want to be defined to the player to a folder called `track` in the `game` folder.
 
 For metadata information and such, refer to the Metadata Section of the Wiki.
